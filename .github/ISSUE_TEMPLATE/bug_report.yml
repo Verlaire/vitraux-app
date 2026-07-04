@@ -1,0 +1,50 @@
+name: "🐛 Bug report"
+description: Something in Vitraux isn't working as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Vitraux! Please search [existing issues](https://github.com/Verlaire/vitraux-app/issues) first.
+        For **security vulnerabilities**, do not file here — follow [SECURITY.md](https://github.com/Verlaire/vitraux-app/blob/main/SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open '...'
+        2. Click '...'
+        3. See error
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Vitraux version
+      placeholder: "e.g. 1.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, clips or logs
+      description: Drag files here to attach. Optional, but they help a lot.
+    validations:
+      required: false

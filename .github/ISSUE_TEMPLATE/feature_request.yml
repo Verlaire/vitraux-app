@@ -1,0 +1,31 @@
+name: "💡 Feature request"
+description: Suggest an idea or improvement for Vitraux.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please check the [roadmap](https://github.com/Verlaire/vitraux-app/blob/main/ROADMAP.md)
+        and [existing requests](https://github.com/Verlaire/vitraux-app/issues?q=is%3Aissue+label%3Aenhancement) first —
+        if it's already there, a 👍 helps us prioritise.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the need, not just the solution — it helps us find the best fix.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+      description: Your proposed feature or change.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: Anything you've tried or considered. Optional.
+    validations:
+      required: false

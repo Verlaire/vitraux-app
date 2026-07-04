@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & Discussions
+    url: https://github.com/Verlaire/vitraux-app/discussions
+    about: Ask "how do I…?", share workflows, and talk with other Vitraux users.
+  - name: 📖 Documentation & Guides
+    url: https://vitraux.neuralward.com/guides
+    about: Getting started, library browser, importing, plans, shortcuts and more.
+  - name: 💳 Licensing & purchases
+    url: https://vitraux.neuralward.com/guides/plans
+    about: Buying, activating or upgrading a Vitraux license.
+  - name: 🔒 Report a security issue
+    url: https://github.com/Verlaire/vitraux-app/security/advisories/new
+    about: Please report vulnerabilities privately, not as a public issue.
