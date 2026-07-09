@@ -5,30 +5,32 @@ All notable changes to Vitraux are published here. The canonical, always-current
 
 Vitraux follows a major-version model: **Standard includes free updates across the major version.**
 
-## 1.5 — Current release
+## 1.2.3 — Current release
 
-The 1.5 release is where Vitraux comes together as a complete desktop media viewer — fast on cold
+Vitraux 1.2.3 focuses on the viewer path, release delivery, and clearer settings for local AI modules.
+
+### Viewer performance
+- Direct image opens now show the requested file immediately instead of briefly showing the previous selection.
+- Large files and RAW images get a fast cached preview while the full image finishes loading.
+- Static image display skips an extra pixmap conversion path for faster handoff into the OpenGL viewer.
+- Folder grids keep their initial top anchor instead of opening slightly scrolled down.
+
+### Updates and release delivery
+- The app checks Neuralward for the latest published version while comparing against its own compiled version.
+- Windows updates now launch the stable online setup updater instead of attempting to run a release payload zip.
+- The installer closes all running Vitraux instances before unpacking the new runtime, then replaces the files.
+
+### Settings and AI modules
+- Model storage controls moved into **My Modules**, with PRO-only visibility and lapsed-PRO disabled states.
+- The About and settings footer now distinguish the installed version from the available version.
+- The release uploader flow is version-based and no longer requires release JSON edits for app releases.
+
+## 1.2.1
+
+This release is where Vitraux comes together as a complete desktop media viewer — fast on cold
 start, format-complete, and built to keep your whole workflow on one screen.
 
-### Viewer
-- Three live grid layouts — **Uniform**, **Liquid Flow** and **Masonry** — that retile as you resize thumbnails.
-- GPU-scaled thumbnails and previews stay fluid through ten-thousand-item folders.
-- Edit in place: crop, rotate, resize and high-quality rescale (bicubic or bilinear-plus-sharpen) with Save / Save As.
-
-### Codecs & formats
-- Broad still-image support including **RAW, HEIF, AVIF, JPEG-XL and APNG** via bundled plugins.
-- Optional **libmpv** playback brings video into the same grid, with inline preview and scrubbing.
-
-### Workflow
-- Nine pinned copy/move destinations — press `1`–`9` to file the current image.
-- Search-as-you-type plus regular-expression search and batch rename.
-- Scripts & commands you can bind to a key, five surface themes, and fully remappable shortcuts.
-
-### Pro AI
-- On-device modules — **AI Lens** semantic search, object detection, **People Train** face grouping, **AI Colorize** and on-image **Translate**.
-- Everything runs locally with ONNX Runtime: no upload, no account, no telemetry.
-
----
+Detailed structured notes are available in [`docs/releases.json`](./docs/releases.json).
 
 Older releases and the full, detailed notes are available on the
 [release notes page](https://vitraux.neuralward.com/guides/release-notes).

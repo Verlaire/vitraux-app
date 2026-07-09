@@ -1,0 +1,68 @@
+{
+  "releases": [
+    {
+      "version": "1.2.3",
+      "date": "2026-07-09",
+      "title": "Faster opens and safer updates",
+      "summary": "Vitraux 1.2.3 focuses on the viewer path, release delivery, and clearer settings for local AI modules.",
+      "highlights": [
+        {
+          "title": "Viewer performance",
+          "items": [
+            "Direct image opens now show the requested file immediately instead of briefly showing the previous selection.",
+            "Large files and RAW images get a fast cached preview while the full image finishes loading.",
+            "Static image display skips an extra pixmap conversion path for faster handoff into the OpenGL viewer.",
+            "Folder grids keep their initial top anchor instead of opening slightly scrolled down."
+          ]
+        },
+        {
+          "title": "Updates and release delivery",
+          "items": [
+            "The app checks Neuralward for the latest published version while comparing against its own compiled version.",
+            "Windows updates now launch the stable online setup updater instead of attempting to run a release payload zip.",
+            "The installer closes all running Vitraux instances before unpacking the new runtime, then replaces the files."
+          ]
+        },
+        {
+          "title": "Settings and AI modules",
+          "items": [
+            "Model storage controls moved into My Modules, with PRO-only visibility and lapsed-PRO disabled states.",
+            "The About and settings footer now distinguish the installed version from the available version.",
+            "The release uploader flow is version-based and no longer requires release JSON edits for app releases."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-07-06",
+      "title": "Complete desktop media workspace",
+      "summary": "Vitraux 1.2.1 brings together the viewer, broad format support, workflow tools, and local AI modules.",
+      "highlights": [
+        {
+          "title": "Viewer",
+          "items": [
+            "Three live grid layouts: Uniform, Liquid Flow, and Masonry.",
+            "GPU-scaled thumbnails and previews stay fluid in very large folders.",
+            "Edit in place with crop, rotate, resize, high-quality rescale, Save, and Save As."
+          ]
+        },
+        {
+          "title": "Codecs and workflow",
+          "items": [
+            "Broad still-image support including RAW, HEIF, AVIF, JPEG-XL, and APNG.",
+            "Optional libmpv playback brings video into the same grid with inline preview and scrubbing.",
+            "Pinned copy and move destinations, regular-expression search, batch rename, scripts, themes, and remappable shortcuts."
+          ]
+        },
+        {
+          "title": "Pro AI",
+          "items": [
+            "On-device AI Lens semantic search, object detection, People Train face grouping, AI Colorize, and Translate.",
+            "Local ONNX Runtime processing keeps media on the user's machine."
+          ]
+        }
+      ]
+    }
+  ]
+}
