@@ -1,0 +1,10 @@
+
+# Secretos: nunca commitear
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+serviceAccount*.json
+*credentials*.json
+*accessKeys*.csv
